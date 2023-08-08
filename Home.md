@@ -22,6 +22,7 @@
 ![Apache Tomcat](https://img.shields.io/badge/apache%20tomcat-%23F8DC75.svg?style=for-the-badge&logo=apache-tomcat&logoColor=black)
 
 ## ⚙️ Infrastructure
+![image](https://github.com/MSAFriends/ecommerce/assets/75304316/5ad3e1d7-ac21-4eb3-99f1-72d33ce2a627)
 
 ## 🤵🏻‍♂️ CI/CD Pipeline
 
