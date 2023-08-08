@@ -2,11 +2,7 @@
 
 ## 📝 Description
 
-## 🚀 Demo
-
 ## 🛠 Tech Stacks
-
-### Front-end
 
 ### Back-end
 
