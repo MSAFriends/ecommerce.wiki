@@ -37,5 +37,5 @@
 
 |                                            Backend                                             |                                             Backend                                              | 
 |:----------------------------------------------------------------------------------------------:|:------------------------------------------------------------------------------------------------:|
-| <img src="https://avatars.githubusercontent.com/u/75304316?v=4" width=100px alt="destitutor"/> | <img src="https://avatars.githubusercontent.com/u/115459147?v=4" width=100px alt="GangminRYOU"/> |
-|                          [destitutor](https://github.com/destitutor)                           |                          [GangminRYOU](https://github.com/GangminRYOU)                           |
+| <img src="https://avatars.githubusercontent.com/u/75304316?v=4" width=100px alt="destitutor"/> | <img src="https://avatars.githubusercontent.com/u/115459147?v=4" width=100px alt="GangminRYOU"/> | <img src="https://avatars.githubusercontent.com/u/81692211?s=96&v=4" width=100px alt="Unan"/> | <img src="https://avatars.githubusercontent.com/u/49235528?s=96&v=4" width=100px alt="In_Sehoon"/> |
+|                          [destitutor](https://github.com/destitutor)                           |                          [GangminRYOU](https://github.com/GangminRYOU)                           |                          [oereo](https://github.com/oereo)                           |                          [unanchoi](https://github.com/unanchoi)                           |
